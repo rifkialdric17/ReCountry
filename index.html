@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diplomacia Web MMO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section id="login-view" class="card">
+      <p class="badge">TEXT GEOPOLITICS MMO</p>
+      <h1>Diplomacia Web</h1>
+      <p class="subtitle">
+        Bangun pabrik, kuasai pasar komoditas, masuk parlemen, dan pimpin diplomasi antarnegara.
+      </p>
+      <button id="google-login-btn" class="btn-primary">
+        Masuk dengan Akun Google
+      </button>
+      <p id="status-msg" class="status"></p>
+    </section>
+
+    <section id="home-view" class="card hidden">
+      <p class="badge">WARGA TERDAFTAR</p>
+      <h2 id="player-name">Memuat...</h2>
+      <div class="stats">
+        <div class="stat-box">
+          <span>Negara</span>
+          <strong id="player-country">-</strong>
+        </div>
+        <div class="stat-box">
+          <span>Kas Pribadi</span>
+          <strong id="player-cash">$0</strong>
+        </div>
+        <div class="stat-box">
+          <span>Energi</span>
+          <strong id="player-energy">0/100</strong>
+        </div>
+      </div>
+      <button id="logout-btn" class="btn-secondary">Keluar</button>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
