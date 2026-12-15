@@ -8,7 +8,7 @@
 </head>
 <body>
   <main class="container">
-    <section id="login-view" class="card">
+    <section id="login-view" class="card login-card">
       <p class="badge">TEXT GEOPOLITICS MMO</p>
       <h1>Diplomacia Web</h1>
       <p class="subtitle">
@@ -20,24 +20,121 @@
       <p id="status-msg" class="status"></p>
     </section>
 
-    <section id="home-view" class="card hidden">
-      <p class="badge">WARGA TERDAFTAR</p>
-      <h2 id="player-name">Memuat...</h2>
-      <div class="stats">
-        <div class="stat-box">
-          <span>Negara</span>
-          <strong id="player-country">-</strong>
+    <section id="game-view" class="game-shell hidden">
+      <header class="topbar">
+        <div>
+          <p class="badge-small" id="player-country">Nusantara</p>
+          <h2 id="player-name">Memuat...</h2>
         </div>
-        <div class="stat-box">
-          <span>Kas Pribadi</span>
-          <strong id="player-cash">$0</strong>
+        <div class="topbar-stats">
+          <span class="pill" id="player-cash">$0</span>
+          <span class="pill" id="player-energy">0/100</span>
         </div>
-        <div class="stat-box">
-          <span>Energi</span>
-          <strong id="player-energy">0/100</strong>
-        </div>
+      </header>
+
+      <div class="tab-content">
+        <article id="tab-home" class="panel">
+          <h3>Ringkasan Warga</h3>
+          <p class="panel-desc">
+            Pantau kondisi negara, status warga, dan akses cepat kegiatan harian Anda.
+          </p>
+          <div class="list-box">
+            <div class="list-row">
+              <span>Status Kewarganegaraan</span>
+              <strong>Aktif</strong>
+            </div>
+            <div class="list-row">
+              <span>Afiliasi Partai</span>
+              <strong>Independen</strong>
+            </div>
+            <div class="list-row">
+              <span>Pangkat Militer</span>
+              <strong>Warga Sipil</strong>
+            </div>
+          </div>
+          <button id="logout-btn" class="btn-secondary">Keluar Akun</button>
+        </article>
+
+        <article id="tab-market" class="panel hidden">
+          <h3>Pabrik &amp; Pasar Komoditas</h3>
+          <p class="panel-desc">
+            Siap dihubungkan ke database produksi dan perdagangan antarpemain pada Tahap 3.
+          </p>
+          <div class="list-box">
+            <div class="list-row">
+              <span>Kulit (Leather)</span>
+              <strong>0 unit</strong>
+            </div>
+            <div class="list-row">
+              <span>Minyak (Oil)</span>
+              <strong>0 barel</strong>
+            </div>
+            <div class="list-row">
+              <span>Emas (Gold)</span>
+              <strong>0 gram</strong>
+            </div>
+            <div class="list-row">
+              <span>Tanah Jarang (Rare Earth)</span>
+              <strong>0 unit</strong>
+            </div>
+          </div>
+        </article>
+
+        <article id="tab-parliament" class="panel hidden">
+          <h3>Parlemen &amp; Diplomasi</h3>
+          <p class="panel-desc">
+            Slot partai, pemilu, pemungutan suara undang-undang, dan perjanjian antarnegara (Tahap 4).
+          </p>
+          <div class="list-box">
+            <div class="list-row">
+              <span>Rancangan UU Aktif</span>
+              <strong>Belum ada</strong>
+            </div>
+            <div class="list-row">
+              <span>Jadwal Pemilu</span>
+              <strong>Menunggu siklus</strong>
+            </div>
+          </div>
+        </article>
+
+        <article id="tab-war" class="panel hidden">
+          <h3>Perang &amp; Wilayah</h3>
+          <p class="panel-desc">
+            Slot pelatihan pasukan, deklarasi perang, dan perebutan wilayah berbasis server (Tahap 5).
+          </p>
+          <div class="list-box">
+            <div class="list-row">
+              <span>Status Perbatasan</span>
+              <strong>Damai</strong>
+            </div>
+            <div class="list-row">
+              <span>Kekuatan Pasukan</span>
+              <strong>0</strong>
+            </div>
+          </div>
+        </article>
+
+        <article id="tab-press" class="panel hidden">
+          <h3>Pers &amp; Obrolan Warga</h3>
+          <p class="panel-desc">
+            Slot artikel berita dan ruang diskusi real-time antarwarga (Tahap 5).
+          </p>
+          <div class="list-box">
+            <div class="list-row">
+              <span>Warta Nasional</span>
+              <strong>Belum ada artikel</strong>
+            </div>
+          </div>
+        </article>
       </div>
-      <button id="logout-btn" class="btn-secondary">Keluar</button>
+
+      <nav class="bottom-nav" aria-label="Menu utama game">
+        <button class="nav-btn active" data-tab="tab-home">Beranda</button>
+        <button class="nav-btn" data-tab="tab-market">Pasar</button>
+        <button class="nav-btn" data-tab="tab-parliament">Parlemen</button>
+        <button class="nav-btn" data-tab="tab-war">Perang</button>
+        <button class="nav-btn" data-tab="tab-press">Pers</button>
+      </nav>
     </section>
   </main>
 
